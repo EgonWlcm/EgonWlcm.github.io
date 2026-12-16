@@ -29,7 +29,7 @@ Open lokaal `index.html` om hem direct te bekijken. Alle links en galerijfoto's 
 - `img/archive/` — oude schilderijen, handtekening en Instagram-afbeelding; worden niet in de galerij getoond
 - `fonts/` — lokaal geladen, vrij gelicentieerde lettertypes
 
-Alle originele foto's zijn bewaard. Enkele relevante foto's komen ook terug in Architecture. De oorspronkelijke Nature-locaties zijn behouden; er waren geen als Noorwegen gelabelde foto's in de aangeleverde site.
+De galerij toont een beperkte voorlopige selectie: Nature 3 collecties (14 foto's), Animals 4 collecties (20 foto's) en Architecture 2 collecties (7 foto's). Alle originele foto's zijn bewaard. De volledige fotolijst van de eerste versie staat in `img/archive/gallery-data-full.json`, zodat je later gemakkelijk foto's kunt terugzetten in `js/gallery-data.js`. Enkele relevante foto's komen ook terug in Architecture. De oorspronkelijke Nature-locaties zijn behouden; er waren geen als Noorwegen gelabelde foto's in de aangeleverde site.
 
 ## Tekst aanpassen
 
