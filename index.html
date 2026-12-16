@@ -1,87 +1,64 @@
-<!DOCTYPE html>
-<html lang="nl">
+<!doctype html>
+<html lang="en" id="top">
 <head>
-    <!-- Line below is needed for mediaqueries/mobile view -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta charset="UTF-8">
-    <title>Mijn Portfolio</title>
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/style.css">
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="description" content="Photography portfolio of Egon Wellecommen — nature, animals and architecture.">
+ <meta name="theme-color" content="#f8f6f1">
+ <title>Egon Wellecommen — Photography</title>
+ <link rel="stylesheet" href="css/reset.css">
+ <link rel="stylesheet" href="css/style.css">
+ <script src="js/script.js" defer></script>
+ 
 </head>
-    
-<div id="lightbox" class="lightbox">
-    <span class="close" onclick="closeLightbox()">×</span>
-    <img id="lightbox-img">
-</div>
-    
 <body>
-
-    <!-- HERO -->
-    <header class="hero">
-
-        <div class="profile">
-
-            <img src="img/me.jpg" alt="Mijn foto" class="profile-pic">
-
-            <img src="img/signature.png" alt="Handtekening" class="signature">
-
-        </div>
-
-        <h1 class="name">Egon Wellecommen</h1>
-
-        <div class="socials">
-            <a href="https://www.instagram.com/pictures_by_goose?igsh=MThyMnIxcjI2aXMzeQ==" target="_blank">
-                <img src="./img/instagram.png" alt="Instagram">
-            </a>
-        </div>
-
-    </header>
-
-    <!-- KNOPPEN -->
-    <div class="buttons">
-        <button onclick="changeImages('set1')"  id="btn1">Nature</button>
-        <button onclick="changeImages('set2')"  id="btn2">Animals</button>
-        <button onclick="changeImages('set3')"  id="btn3">Paintings</button>
-    </div>
-    <p class="contact-link">
-        <a href="#contact">Contact Me</a>
-    </p>
-
-    <!-- GALERIJ -->
-    <div class="gallery" id="gallery"></div>
-    <script src="js/script.js" defer></script>
-
-    <section class="contact-section" id="contact">
-        <h2>Contact</h2>
-
-        <form action="https://formsubmit.co/egon.wellecommen@gmail.com" method="POST">
-            <input type="text" name="name" placeholder="Your name" required>
-            <input type="email" name="email" placeholder="Your email" required>
-            <textarea name="message" placeholder="Your message" required></textarea>
-    
-            <button type="submit">Send message</button>
-        </form>
-    </section>
-</body>
-<footer class="footer">
-    <div class="footer-content">
-        <h3>Egon Wellecommen</h3>
-
-        <p>
-            <a href="https://www.instagram.com/pictures_by_goose?igsh=MThyMnIxcjI2aXMzeQ==" target="_blank">
-                @pictures_by_goose
-            </a>
-        </p>
-<!--
-        <p>
-            <a href="mailto:egon.wellecommen@gmail.com">
-                egon.wellecommen@gmail.com
-            </a>
-        </p>
--->
-        <p class="copyright">
-            © 2026 Egon Wellecommen
-        </p>
-    </div>
+ <header class="site-nav"><a href="index.html" class="brand">Egon Wellecommen</a><nav aria-label="Main navigation"><ul class="nav-links"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="gallery.html">My Gallery</a></li><li><a href="about.html">About me</a></li><li><a href="contact.html">Contact</a></li></ul></nav></header>
+ <main>
+ <section class="home-hero" aria-label="Photography portfolio">
+  <div class="montage">
+   <a href="gallery.html?category=nature" class="montage-tile tile-01" aria-label="Explore nature: Waterfall in Iceland"><img src="img/home/tile-01.webp" alt="Waterfall in Iceland" decoding="async"></a>
+<a href="gallery.html?category=animals" class="montage-tile tile-02" aria-label="Explore animals: Red panda"><img src="img/home/tile-02.webp" alt="Red panda" decoding="async"></a>
+<a href="gallery.html?category=architecture" class="montage-tile tile-03" aria-label="Explore architecture: Buildings in the mountains"><img src="img/home/tile-03.webp" alt="Buildings in the mountains" decoding="async"></a>
+<a href="gallery.html?category=nature" class="montage-tile tile-04" aria-label="Explore nature: Lake at sunset"><img src="img/home/tile-04.webp" alt="Lake at sunset" decoding="async"></a>
+<a href="gallery.html?category=nature" class="montage-tile tile-05" aria-label="Explore nature: Mountain clouds"><img src="img/home/tile-05.webp" alt="Mountain clouds" decoding="async"></a>
+<a href="gallery.html?category=animals" class="montage-tile tile-06" aria-label="Explore animals: Blue butterfly"><img src="img/home/tile-06.webp" alt="Blue butterfly" decoding="async"></a>
+<a href="gallery.html?category=nature" class="montage-tile tile-07" aria-label="Explore nature: Icelandic crater"><img src="img/home/tile-07.webp" alt="Icelandic crater" decoding="async"></a>
+<a href="gallery.html?category=animals" class="montage-tile tile-08" aria-label="Explore animals: Big cat"><img src="img/home/tile-08.webp" alt="Big cat" decoding="async"></a>
+<a href="gallery.html?category=nature" class="montage-tile tile-09" aria-label="Explore nature: Dolomites mountain landscape"><img src="img/home/tile-09.webp" alt="Dolomites mountain landscape" decoding="async"></a>
+<a href="gallery.html?category=architecture" class="montage-tile tile-10" aria-label="Explore architecture: Church in the valley"><img src="img/home/tile-10.webp" alt="Church in the valley" decoding="async"></a>
+<a href="gallery.html?category=animals" class="montage-tile tile-11" aria-label="Explore animals: Red panda among branches"><img src="img/home/tile-11.webp" alt="Red panda among branches" decoding="async"></a>
+   <figure class="portrait-card"><img src="img/home/portrait.jpg" alt="Egon Wellecommen in the mountains" fetchpriority="high"><figcaption><h1>Egon<br>Wellecommen</h1><p class="eyebrow">Photography portfolio</p></figcaption></figure>
+  </div>
+  <a class="discover" href="#discover"><span>Discover my portfolio</span><span aria-hidden="true"></span></a>
+ </section>
+ <section class="home-intro section-pad" id="discover">
+  <div class="container split">
+   <div class="split-photo"><img src="img/about/in-the-mountains.jpg" alt="A quiet moment looking out over the Dolomites" loading="lazy"></div>
+   <div class="split-copy">
+    <p class="eyebrow">Behind the lens</p>
+    <h2>Hi, I’m Egon.</h2>
+    <!-- EDIT: replace this introduction with your own text. -->
+    <p>Photography is my way of slowing down and noticing the world around me. I’m drawn to wild landscapes, the character of animals and the details that make a place feel unique.</p>
+    <p>Here you’ll find a collection of the places, moments and subjects I’ve captured along the way.</p>
+    <a class="text-link" href="about.html">More about me <span aria-hidden="true">→</span></a>
+   </div>
+  </div>
+ </section>
+ <section class="container work-preview" aria-labelledby="selected-work">
+  <div class="preview-heading"><h2 id="selected-work">Selected work</h2><a class="text-link" href="gallery.html">View my gallery <span aria-hidden="true">→</span></a></div>
+  <div class="preview-grid">
+   <a class="preview-item" href="gallery.html?category=nature"><figure><img src="img/gallery/nature/iceland/p1-69.jpg" alt="Waterfall in Iceland" loading="lazy"><figcaption>Nature <span aria-hidden="true">↗</span></figcaption></figure></a>
+   <a class="preview-item" href="gallery.html?category=animals"><figure><img src="img/gallery/animals/red-pandas/p2_14.jpg" alt="Red panda in foliage" loading="lazy"><figcaption>Animals <span aria-hidden="true">↗</span></figcaption></figure></a>
+   <a class="preview-item" href="gallery.html?category=architecture"><figure><img src="img/gallery/architecture/landscape/p1-15.jpg" alt="Church in a mountain valley" loading="lazy"><figcaption>Architecture <span aria-hidden="true">↗</span></figcaption></figure></a>
+  </div>
+ </section>
+</main>
+ <footer class="site-footer">
+ <div class="footer-inner">
+  <a class="brand" href="index.html">Egon Wellecommen</a>
+  <div class="footer-links"><a href="gallery.html">My Gallery</a><a href="about.html">About me</a><a href="contact.html">Contact</a><a href="https://www.instagram.com/pictures_by_goose/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
+ </div>
+ <div class="footer-bottom"><span>© <span id="year">2026</span> Egon Wellecommen</span><a href="#top">Back to top ↑</a></div>
 </footer>
+</body>
 </html>

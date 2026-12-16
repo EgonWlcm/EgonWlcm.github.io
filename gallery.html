@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="description" content="Photography portfolio of Egon Wellecommen — nature, animals and architecture.">
+ <meta name="theme-color" content="#f8f6f1">
+ <title>My Gallery | Egon Wellecommen — Photography</title>
+ <link rel="stylesheet" href="css/reset.css">
+ <link rel="stylesheet" href="css/style.css">
+ <script src="js/script.js" defer></script>
+ <script src="js/gallery-data.js" defer></script>
+ <script src="js/gallery.js" defer></script>
+</head>
+<body>
+ <header class="site-nav site-nav--border"><a href="index.html" class="brand">Egon Wellecommen</a><nav aria-label="Main navigation"><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="gallery.html" aria-current="page">My Gallery</a></li><li><a href="about.html">About me</a></li><li><a href="contact.html">Contact</a></li></ul></nav></header>
+ <main class="gallery-page">
+ <div class="page-heading"><p class="eyebrow">Explore</p><h1>My Gallery</h1></div>
+ <div class="gallery-wrap">
+  <div class="gallery-controls" role="group" aria-label="Photography categories">
+   <button type="button" data-category="nature" aria-pressed="true">Nature</button>
+   <button type="button" data-category="animals" aria-pressed="false">Animals</button>
+   <button type="button" data-category="architecture" aria-pressed="false">Architecture</button>
+  </div>
+  <div id="gallery" aria-live="polite"></div>
+  <noscript><p class="gallery-status">Please enable JavaScript to explore the gallery.</p></noscript>
+ </div>
+</main>
+<dialog id="lightbox" class="lightbox" aria-label="Full-size photograph">
+ <button class="lightbox-close" type="button" aria-label="Close photograph">×</button>
+ <button class="lightbox-prev" type="button" aria-label="Previous photograph">‹</button>
+ <figure class="lightbox-figure"><img id="lightbox-img" alt=""><figcaption class="lightbox-caption" id="lightbox-caption"></figcaption></figure>
+ <button class="lightbox-next" type="button" aria-label="Next photograph">›</button>
+</dialog>
+ <footer class="site-footer">
+ <div class="footer-inner">
+  <a class="brand" href="index.html">Egon Wellecommen</a>
+  <div class="footer-links"><a href="gallery.html">My Gallery</a><a href="about.html">About me</a><a href="contact.html">Contact</a><a href="https://www.instagram.com/pictures_by_goose/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
+ </div>
+ <div class="footer-bottom"><span>© <span id="year">2026</span> Egon Wellecommen</span><a href="#top">Back to top ↑</a></div>
+</footer>
+</body>
+</html>
