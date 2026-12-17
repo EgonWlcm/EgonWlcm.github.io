@@ -352,12 +352,6 @@ const GALLERY = {
       "note": "",
       "photos": [
         {
-          "src": "img/gallery/architecture/landscape/a-17.jpg",
-          "width": 1536,
-          "height": 2048,
-          "shape": "wide"
-        },
-        {
           "src": "img/gallery/architecture/landscape/a-18.jpg",
           "width": 1536,
           "height": 2048,
@@ -401,18 +395,6 @@ const GALLERY = {
         },
                 {
           "src": "img/gallery/architecture/landscape/a-28.jpg",
-          "width": 1536,
-          "height": 2048,
-          "shape": "wide"
-        },
-                {
-          "src": "img/gallery/architecture/landscape/a-30.jpg",
-          "width": 1536,
-          "height": 2048,
-          "shape": "wide"
-        },
-                {
-          "src": "img/gallery/architecture/landscape/a-27.jpg",
           "width": 1536,
           "height": 2048,
           "shape": "wide"
@@ -492,6 +474,43 @@ const GALLERY = {
         },
                 {
           "src": "img/gallery/architecture/details/i.jpg",
+          "width": 1229,
+          "height": 1536,
+          "shape": "wide"
+        }
+      ]
+    },
+    {
+      "title": "Norway",
+      "slug": "norway",
+      "note": "",
+      "photos": [
+        {
+          "src": "img/gallery/architecture/norway/a.jpg",
+          "width": 1229,
+          "height": 1536,
+          "shape": "wide"
+        },
+        {
+          "src": "img/gallery/architecture/norway/b.jpg",
+          "width": 1229,
+          "height": 1536,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/norway/c.jpg",
+          "width": 1229,
+          "height": 1536,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/norway/d.jpg",
+          "width": 1229,
+          "height": 1536,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/norway/e.jpg",
           "width": 1229,
           "height": 1536,
           "shape": "wide"
