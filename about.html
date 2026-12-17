@@ -10,6 +10,15 @@
  <link rel="stylesheet" href="css/style.css">
  <script src="js/script.js" defer></script>
  
+ <style>
+  .about-facts{margin-top:clamp(60px,9vw,120px);padding-top:38px;border-top:1px solid var(--line)}
+  .about-facts h3{margin-bottom:28px}
+  .facts-grid{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,6vw,80px)}
+  .fact{min-width:0;padding:21px 0;border-bottom:1px solid var(--line)}
+  .fact dt{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--olive);margin-bottom:7px}
+  .fact dd{margin:0;color:var(--ink);font-size:17px;line-height:1.55;overflow-wrap:break-word}
+  @media(max-width:650px){.about-facts{margin-top:60px;padding-top:26px}.about-facts h3{margin-bottom:14px}.facts-grid{column-gap:18px}.fact{padding:16px 0}.fact dd{font-size:15px}}
+ </style>
 </head>
 <body>
  <header class="site-nav site-nav--border"><a href="index.html" class="brand">Egon Wellecommen</a><nav aria-label="Main navigation"><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="gallery.html">My Gallery</a></li><li><a href="about.html" aria-current="page">About me</a></li><li><a href="contact.html">Contact</a></li></ul></nav></header>
@@ -19,21 +28,32 @@
   <section class="split">
    <div class="split-photo"><img src="img/about/portrait.jpg" alt="Portrait of Egon Wellecommen in the Dolomites"></div>
    <div class="split-copy">
-    <p class="eyebrow">Behind the lens</p>
-    <h2>Hi, I’m Egon.</h2>
-    <!-- EDIT: add your own biography, background, camera gear or inspiration. -->
-    <p>I love exploring new places and capturing the small details that are easy to miss. Photography allows me to remember not just what a place looked like, but how it felt to be there.</p>
-    <p>My work brings together three things I’m drawn to: nature, animals and architecture. From mountain trails and changing skies to intimate animal portraits, I enjoy finding a different perspective.</p>
-    <a class="text-link" href="gallery.html">Explore my photographs <span aria-hidden="true">→</span></a>
+    <h2>A little about me</h2>
+    <p>My name is Egon Wellecommen. I have a strong interest in photography, travelling and digital art. I hold a degree in Digital Arts, which has given me a broader understanding of visual design, composition and colour.</p>
+    <p>I enjoy exploring new destinations and discovering places that are different from my everyday surroundings. Photography has become an important part of my travels and a way to document my experiences.</p>
+    <a class="text-link" href="gallery.html">Explore my gallery <span aria-hidden="true">→</span></a>
    </div>
   </section>
   <section class="about-more">
    <div class="split-copy">
-    <h3>Always looking closer.</h3>
-    <p style="margin-top:19px">For me, the best part of photography is discovering what is already there. A change of light, an unexpected detail or a quiet moment can tell an entirely different story.</p>
+    <h3>My photography</h3>
+    <p style="margin-top:19px">My main interests are nature, wildlife and architecture. I enjoy the variety these subjects offer, from mountain landscapes and impressive buildings to the smaller details found in nature.</p>
+    <p>Some of the destinations featured in my portfolio include Iceland and the Italian Dolomites. I look forward to exploring more destinations and expanding my collection of photographs.</p>
+    <p>I continue to develop my photography skills by experimenting with different compositions, perspectives, lighting conditions and editing techniques.</p>
     <a class="text-link" href="contact.html">Get in touch <span aria-hidden="true">→</span></a>
    </div>
    <img src="img/about/landscape.jpg" alt="Light and shadow across the mountains" loading="lazy">
+  </section>
+  <section class="about-facts" aria-labelledby="facts-title">
+   <h3 id="facts-title">A few facts about me</h3>
+   <dl class="facts-grid">
+    <div class="fact"><dt>Based in</dt><dd>Belgium</dd></div>
+    <div class="fact"><dt>Background</dt><dd>Digital Arts</dd></div>
+    <div class="fact"><dt>Camera</dt><dd>Canon EOS R7</dd></div>
+    <div class="fact"><dt>Photographed in</dt><dd>Iceland and the Italian Dolomites</dd></div>
+    <div class="fact"><dt>Travel interests</dt><dd>Canada and Japan</dd></div>
+    <div class="fact"><dt>Upcoming trip</dt><dd>Kyrgyzstan</dd></div>
+   </dl>
   </section>
  </div>
 </main>
