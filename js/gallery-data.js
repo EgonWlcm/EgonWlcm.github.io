@@ -4,7 +4,7 @@ const GALLERY = {
     {
       "title": "Dolomites",
       "slug": "dolomites",
-      "note": "Italy",
+      "note": "",
       "photos": [
         {
           "src": "img/gallery/nature/dolomites/p1-5.jpg",
