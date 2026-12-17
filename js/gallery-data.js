@@ -354,68 +354,57 @@ const GALLERY = {
         {
           "src": "img/gallery/architecture/landscape/a-18.jpg",
           "width": 1536,
-          "height": 2048,
-          "shape": "wide"
+          "height": 2048
         },
                 {
           "src": "img/gallery/architecture/landscape/a-24.jpg",
           "width": 1536,
-          "height": 2048,
-          "shape": "wide"
+          "height": 2048
         },
                 {
           "src": "img/gallery/architecture/landscape/a-20.jpg",
           "width": 1536,
-          "height": 2048,
-          "shape": "wide"
+          "height": 2048
         },
                 {
           "src": "img/gallery/architecture/landscape/a-21.jpg",
           "width": 1536,
-          "height": 2048,
-          "shape": "wide"
+          "height": 2048
         },
                 {
           "src": "img/gallery/architecture/landscape/a-22.jpg",
           "width": 1536,
-          "height": 2048,
-          "shape": "wide"
+          "height": 2048
         },
                 {
           "src": "img/gallery/architecture/landscape/a-23.jpg",
           "width": 1536,
-          "height": 2048,
-          "shape": "wide"
+          "height": 2048
         },
                 {
           "src": "img/gallery/architecture/landscape/a-19.jpg",
           "width": 1536,
-          "height": 2048,
-          "shape": "wide"
+          "height": 2048
         },
                 {
           "src": "img/gallery/architecture/landscape/a-28.jpg",
           "width": 1536,
-          "height": 2048,
-          "shape": "wide"
+          "height": 2048
         },
                 {
           "src": "img/gallery/architecture/landscape/a-25.jpg",
           "width": 1536,
-          "height": 2048,
-          "shape": "wide"
+          "height": 2048
         },
                 {
           "src": "img/gallery/architecture/landscape/a-29.jpg",
           "width": 1536,
-          "height": 2048,
-          "shape": "wide"
+          "height": 2048
         },
                 {
           "src": "img/gallery/architecture/landscape/a-26.jpg",
           "width": 1536,
-          "height": 2048,
-          "shape": "wide"
+          "height": 2048
         }
       ]
     },
@@ -427,56 +416,49 @@ const GALLERY = {
         {
           "src": "img/gallery/architecture/details/a.jpg",
           "width": 1229,
-          "height": 1536,
-          "shape": "wide"
+          "height": 1536
         },
         {
           "src": "img/gallery/architecture/details/b.jpg",
           "width": 1229,
-          "height": 1536,
-          "shape": "wide"
+          "height": 1536
         },
                 {
           "src": "img/gallery/architecture/details/c.jpg",
           "width": 1229,
-          "height": 1536,
-          "shape": "wide"
+          "height": 1536
         },
                 {
           "src": "img/gallery/architecture/details/d.jpg",
           "width": 1229,
-          "height": 1536,
-          "shape": "wide"
+          "height": 1536
         },
                 {
           "src": "img/gallery/architecture/details/e.jpg",
           "width": 1229,
-          "height": 1536,
-          "shape": "wide"
+          "height": 1536
+
         },
                 {
           "src": "img/gallery/architecture/details/f.jpg",
           "width": 1229,
-          "height": 1536,
-          "shape": "wide"
+          "height": 1536
+
         },
                 {
           "src": "img/gallery/architecture/details/g.jpg",
           "width": 1229,
-          "height": 1536,
-          "shape": "wide"
+          "height": 1536
         },
                 {
           "src": "img/gallery/architecture/details/h.jpg",
           "width": 1229,
-          "height": 1536,
-          "shape": "wide"
+          "height": 1536
         },
                 {
           "src": "img/gallery/architecture/details/i.jpg",
           "width": 1229,
-          "height": 1536,
-          "shape": "wide"
+          "height": 1536
         }
       ]
     },
@@ -488,38 +470,32 @@ const GALLERY = {
         {
           "src": "img/gallery/architecture/norway/a.jpeg",
           "width": 1229,
-          "height": 1536,
-          "shape": "wide"
+          "height": 1536
         },
         {
           "src": "img/gallery/architecture/norway/b.jpg",
           "width": 1229,
-          "height": 1536,
-          "shape": "wide"
+          "height": 1536
         },
                 {
           "src": "img/gallery/architecture/norway/c.jpeg",
           "width": 1229,
-          "height": 1536,
-          "shape": "wide"
+          "height": 1536
         },
                 {
           "src": "img/gallery/architecture/norway/d.jpeg",
           "width": 1229,
-          "height": 1536,
-          "shape": "wide"
+          "height": 1536
         },
                 {
           "src": "img/gallery/architecture/norway/e.jpg",
           "width": 1229,
-          "height": 1536,
-          "shape": "wide"
+          "height": 1536
         },
                 {
           "src": "img/gallery/architecture/norway/f.jpeg",
           "width": 1229,
-          "height": 1536,
-          "shape": "wide"
+          "height": 1536
         }
       ]
     }
