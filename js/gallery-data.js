@@ -253,17 +253,17 @@ const GALLERY = {
       "note": "",
       "photos": [
         {
+          "src": "img/gallery/animals/big-cats/p2_102.jpg",
+          "width": 1229,
+          "height": 1536
+        },
+        {
           "src": "img/gallery/animals/big-cats/p2_12.jpg",
           "width": 1229,
           "height": 1536
         },
         {
-          "src": "img/gallery/animals/big-cats/p2_32.jpg",
-          "width": 1229,
-          "height": 1536
-        },
-        {
-          "src": "img/gallery/animals/big-cats/p2_52.jpg",
+          "src": "img/gallery/animals/big-cats/p2_104.jpg",
           "width": 1229,
           "height": 1536
         },
@@ -273,7 +273,7 @@ const GALLERY = {
           "height": 2592
         },
         {
-          "src": "img/gallery/animals/big-cats/p2_2.jpg",
+          "src": "img/gallery/animals/big-cats/p2_48.jpg",
           "width": 1229,
           "height": 1536
         }
