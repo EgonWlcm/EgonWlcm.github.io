@@ -11,7 +11,7 @@
  <script src="js/script.js" defer></script>
  
 </head>
-<body>
+<body class="home-page">
  <header class="site-nav"><a href="index.html" class="brand">Egon Wellecommen</a><nav aria-label="Main navigation"><ul class="nav-links"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="gallery.html">My Gallery</a></li><li><a href="about.html">About me</a></li><li><a href="contact.html">Contact</a></li></ul></nav></header>
  <main>
  <section class="home-hero" aria-label="Photography portfolio">
@@ -27,9 +27,20 @@
 <a href="gallery.html?category=nature" class="montage-tile tile-09" aria-label="Explore nature: Dolomites mountain landscape"><img src="img/home/tile-09.webp" alt="Dolomites mountain landscape" decoding="async"></a>
 <a href="gallery.html?category=architecture" class="montage-tile tile-10" aria-label="Explore architecture: Church in the valley"><img src="img/home/tile-10.webp" alt="Church in the valley" decoding="async"></a>
 <a href="gallery.html?category=animals" class="montage-tile tile-11" aria-label="Explore animals: Red panda among branches"><img src="img/home/tile-11.webp" alt="Red panda among branches" decoding="async"></a>
-   <figure class="portrait-card"><img src="img/home/portrait.jpg" alt="Egon Wellecommen in the mountains" fetchpriority="high"><figcaption><h1>Egon<br>Wellecommen</h1><p class="eyebrow">Photography portfolio</p></figcaption></figure>
+   <figure class="portrait-card">
+    <div class="portrait-strip portrait-strip--top">
+     <a class="montage-tile" href="gallery.html?category=nature" aria-label="Explore nature: Mountain lake in the Dolomites"><img src="img/gallery/nature/dolomites/p1-29.jpg" alt="Mountain lake in the Dolomites" decoding="async"></a>
+     <a class="montage-tile" href="gallery.html?category=animals" aria-label="Explore animals: Orangutan"><img src="img/gallery/animals/primates/p2_87.jpg" alt="Orangutan" decoding="async"></a>
+    </div>
+    <img class="portrait-image" src="img/home/portrait.jpg" alt="Egon Wellecommen in the mountains" fetchpriority="high">
+    <div class="portrait-strip portrait-strip--bottom">
+     <a class="montage-tile" href="gallery.html?category=nature" aria-label="Explore nature: Icelandic landscape"><img src="img/gallery/nature/iceland/p1-76.jpg" alt="Icelandic landscape" decoding="async"></a>
+     <a class="montage-tile" href="gallery.html?category=animals" aria-label="Explore animals: Young birds"><img src="img/gallery/animals/birds/p2_75.jpg" alt="Young birds" decoding="async"></a>
+    </div>
+    <figcaption class="portrait-name"><h1>Egon<br>Wellecommen</h1><p class="eyebrow">Photography portfolio</p></figcaption>
+   </figure>
   </div>
-  <a class="discover" href="#discover"><span>Discover my portfolio</span><span aria-hidden="true"></span></a>
+  <a class="discover" href="#discover"><span class="discover-arrow" aria-hidden="true"></span><span>Discover my portfolio</span></a>
  </section>
  <section class="home-intro section-pad" id="discover">
   <div class="container split">
@@ -60,5 +71,47 @@
  </div>
  <div class="footer-bottom"><span>© <span id="year">2026</span> Egon Wellecommen</span><a href="#top">Back to top ↑</a></div>
 </footer>
+<script>
+ // On touchscreens, show one photograph in colour every three seconds.
+ (() => {
+   const tiles = Array.from(document.querySelectorAll('.montage .montage-tile'));
+   const noHover = window.matchMedia('(hover: none)');
+   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+   const compactLayout = window.matchMedia('(max-width: 650px)');
+   let timer = null;
+   let current = null;
+
+   function stopCycle() {
+     if (timer !== null) window.clearInterval(timer);
+     timer = null;
+     if (current) current.classList.remove('is-colour-active');
+     current = null;
+   }
+
+   function startCycle() {
+     stopCycle();
+     if (!noHover.matches || reducedMotion.matches || document.hidden) return;
+     // Exclude the tiles that are hidden by the mobile grid layout.
+     const visibleTiles = tiles.filter(tile => tile.getClientRects().length > 0);
+     if (!visibleTiles.length) return;
+     let index = 0;
+     function nextPhoto() {
+       if (current) current.classList.remove('is-colour-active');
+       current = visibleTiles[index];
+       current.classList.add('is-colour-active');
+       index = (index + 1) % visibleTiles.length;
+     }
+     nextPhoto();
+     if (visibleTiles.length > 1) timer = window.setInterval(nextPhoto, 3000);
+   }
+
+   for (const media of [noHover, reducedMotion, compactLayout]) {
+     if (media.addEventListener) media.addEventListener('change', startCycle);
+     else if (media.addListener) media.addListener(startCycle);
+   }
+   document.addEventListener('visibilitychange', startCycle);
+   startCycle();
+ })();
+</script>
 </body>
 </html>
