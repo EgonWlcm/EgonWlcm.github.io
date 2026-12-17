@@ -23,19 +23,123 @@
   }
 
   // Every tile has a planned aspect ratio. CSS grid packs them like masonry.
-  function layoutMasonry() {
-    root.querySelectorAll('.masonry').forEach(grid => {
-      const styles = getComputedStyle(grid);
-      const columnWidth = parseFloat(styles.gridTemplateColumns.split(' ')[0]);
-      const row = parseFloat(styles.gridAutoRows);
-      const gap = parseFloat(styles.rowGap);
-      if (!columnWidth || !row) return;
-      grid.querySelectorAll('[data-ratio]').forEach(tile => {
-        const height = columnWidth * Number(tile.dataset.ratio);
-        tile.style.gridRowEnd = 'span ' + Math.max(1, Math.ceil((height + gap) / (row + gap)));
-      });
+
+function layoutMasonry() {
+  root.querySelectorAll('.masonry').forEach(grid => {
+    const photos = Array.from(
+      grid.querySelectorAll('.gallery-photo')
+    );
+    const title = grid.querySelector('.collection-tile');
+
+    if (!title || !grid.clientWidth) return;
+
+    const compact = window.matchMedia(
+      '(max-width: 650px)'
+    ).matches;
+
+    const count = Math.min(
+      Math.max(photos.length, 1),
+      compact || photos.length < 5 ? 2 : 3
+    );
+
+    grid.style.gridTemplateColumns =
+      `repeat(${count}, minmax(0, 1fr))`;
+
+    grid.style.gridAutoRows = '1px';
+    grid.style.gridAutoFlow = 'row';
+
+    const styles = getComputedStyle(grid);
+    const gap = parseFloat(styles.rowGap) || 0;
+    const columnGap = parseFloat(styles.columnGap) || 0;
+
+    const width =
+      (grid.clientWidth - (count - 1) * columnGap) / count;
+
+    const step = 1 + gap;
+
+    const titleSpan = Math.ceil(
+      (Math.max(100, Math.min(185, width * .50)) + gap)
+      / step
+    );
+
+    title.style.padding = '10px';
+    title.querySelector('h2').style.fontSize =
+      'clamp(23px, 3vw, 45px)';
+
+    const columns = Array.from(
+      { length: count },
+      (_, i) => ({
+        tiles: [],
+        total: i === count - 1 ? titleSpan : 0
+      })
+    );
+
+    photos.forEach((tile, i) => {
+      const weight = Math.max(
+        1,
+        (width * (Number(tile.dataset.ratio) || 1.3) + gap)
+        / step
+      );
+
+      const column = i < count
+        ? columns[i]
+        : columns.reduce((a, b) =>
+            a.total <= b.total ? a : b
+          );
+
+      column.tiles.push({ tile, weight });
+      column.total += weight;
     });
-  }
+
+    const target = Math.max(
+      Math.round(
+        columns.reduce((sum, c) => sum + c.total, 0)
+        / count
+      ),
+      ...columns.map((c, i) =>
+        c.tiles.length + (i === count - 1 ? titleSpan : 0)
+      )
+    );
+
+    columns.forEach((column, i) => {
+      let row = 1;
+
+      let remaining = target -
+        (i === count - 1 ? titleSpan : 0);
+
+      let weights = column.tiles.reduce(
+        (sum, item) => sum + item.weight, 0
+      );
+
+      column.tiles.forEach(({ tile, weight }, j) => {
+        const left = column.tiles.length - j - 1;
+
+        const span = left === 0
+          ? remaining
+          : Math.max(
+              1,
+              Math.min(
+                remaining - left,
+                Math.round(remaining * weight / weights)
+              )
+            );
+
+        tile.style.gridColumn = String(i + 1);
+        tile.style.gridRow = `${row} / ${row + span}`;
+
+        row += span;
+        remaining -= span;
+        weights -= weight;
+      });
+
+      if (i === count - 1) {
+        title.style.gridColumn = String(i + 1);
+        title.style.gridRow = `${row} / ${row + titleSpan}`;
+      }
+    });
+  });
+}
+
 
   function render(category, updateUrl = false) {
     if (!allowed.includes(category)) category = 'nature';
