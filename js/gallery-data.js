@@ -347,39 +347,94 @@ const GALLERY = {
   ],
   "architecture": [
     {
-      "title": "Built into the landscape",
+      "title": "Prague",
       "slug": "landscape",
       "note": "",
       "photos": [
         {
-          "src": "img/gallery/architecture/landscape/p1-15.jpg",
+          "src": "img/gallery/architecture/landscape/a-17.jpg",
           "width": 1536,
           "height": 2048,
           "shape": "wide"
         },
         {
-          "src": "img/gallery/architecture/landscape/p1-23.jpg",
-          "width": 1536,
-          "height": 2048
-        },
-        {
-          "src": "img/gallery/architecture/landscape/p1-12.jpg",
+          "src": "img/gallery/architecture/landscape/a-18.jpg",
           "width": 1536,
           "height": 2048,
           "shape": "wide"
         },
-        {
-          "src": "img/gallery/architecture/landscape/p1-42.jpg",
+                {
+          "src": "img/gallery/architecture/landscape/a-19.jpg",
           "width": 1536,
           "height": 2048,
           "shape": "wide"
         },
-        {
-          "src": "img/gallery/architecture/landscape/p1-64.jpg",
+                {
+          "src": "img/gallery/architecture/landscape/a-20.jpg",
           "width": 1536,
           "height": 2048,
           "shape": "wide"
-        }
+        },
+                {
+          "src": "img/gallery/architecture/landscape/a-21.jpg",
+          "width": 1536,
+          "height": 2048,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/landscape/a-22.jpg",
+          "width": 1536,
+          "height": 2048,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/landscape/a-23.jpg",
+          "width": 1536,
+          "height": 2048,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/landscape/a-24.jpg",
+          "width": 1536,
+          "height": 2048,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/landscape/a-25.jpg",
+          "width": 1536,
+          "height": 2048,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/landscape/a-26.jpg",
+          "width": 1536,
+          "height": 2048,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/landscape/a-27.jpg",
+          "width": 1536,
+          "height": 2048,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/landscape/a-28.jpg",
+          "width": 1536,
+          "height": 2048,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/landscape/a-29.jpg",
+          "width": 1536,
+          "height": 2048,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/landscape/a-30.jpg",
+          "width": 1536,
+          "height": 2048,
+          "shape": "wide"
+        },
       ]
     },
     {
