@@ -7,18 +7,18 @@ const GALLERY = {
       "note": "Italy",
       "photos": [
         {
-          "src": "img/gallery/nature/dolomites/p1-6.jpg",
+          "src": "img/gallery/nature/dolomites/p1-5.jpg",
           "width": 1536,
           "height": 2048,
           "shape": "wide"
         },
         {
-          "src": "img/gallery/nature/dolomites/p1-29.jpg",
+          "src": "img/gallery/nature/dolomites/p1-7.jpg",
           "width": 1536,
           "height": 2048
         },
         {
-          "src": "img/gallery/nature/dolomites/p1-37.jpg",
+          "src": "img/gallery/nature/dolomites/p1-23.jpg",
           "width": 1536,
           "height": 2048
         },
@@ -29,7 +29,19 @@ const GALLERY = {
           "shape": "wide"
         },
         {
-          "src": "img/gallery/nature/dolomites/p1-59.jpg",
+          "src": "img/gallery/nature/dolomites/p1-32.jpg",
+          "width": 1536,
+          "height": 2048,
+          "shape": "wide"
+        }
+        {
+          "src": "img/gallery/nature/dolomites/p1-41.jpg",
+          "width": 1536,
+          "height": 2048,
+          "shape": "wide"
+        }
+        {
+          "src": "img/gallery/nature/dolomites/p1-12.jpg",
           "width": 1536,
           "height": 2048,
           "shape": "wide"
@@ -42,17 +54,17 @@ const GALLERY = {
       "note": "",
       "photos": [
         {
-          "src": "img/gallery/nature/iceland/p1-67.jpg",
+          "src": "img/gallery/nature/iceland/p1-63.jpg",
           "width": 1536,
           "height": 2048
         },
         {
-          "src": "img/gallery/nature/iceland/p1-69.jpg",
+          "src": "img/gallery/nature/iceland/p1-76.jpg",
           "width": 1536,
           "height": 2048
         },
         {
-          "src": "img/gallery/nature/iceland/p1-68.jpg",
+          "src": "img/gallery/nature/iceland/p1-78.jpg",
           "width": 1536,
           "height": 2048,
           "shape": "wide"
@@ -63,7 +75,7 @@ const GALLERY = {
           "height": 2048
         },
         {
-          "src": "img/gallery/nature/iceland/p1-76.jpg",
+          "src": "img/gallery/nature/iceland/p1-70.jpg",
           "width": 1536,
           "height": 2048
         }
