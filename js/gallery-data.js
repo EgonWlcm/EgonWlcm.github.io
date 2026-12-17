@@ -74,6 +74,36 @@ const GALLERY = {
           "width": 1536,
           "height": 2048
         },
+                {
+          "src": "img/gallery/nature/iceland/a.jpg",
+          "width": 1536,
+          "height": 2048
+        },
+                {
+          "src": "img/gallery/nature/iceland/b.jpg",
+          "width": 1536,
+          "height": 2048
+        },
+                {
+          "src": "img/gallery/nature/iceland/c.jpg",
+          "width": 1536,
+          "height": 2048
+        },
+                {
+          "src": "img/gallery/nature/iceland/d.jpg",
+          "width": 1536,
+          "height": 2048
+        },
+                {
+          "src": "img/gallery/nature/iceland/e.jpg",
+          "width": 1536,
+          "height": 2048
+        },
+                {
+          "src": "img/gallery/nature/iceland/f.jpg",
+          "width": 1536,
+          "height": 2048
+        },
         {
           "src": "img/gallery/nature/iceland/p1-70.jpg",
           "width": 1536,
