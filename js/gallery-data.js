@@ -112,7 +112,7 @@ const GALLERY = {
       ]
     },
     {
-      "title": "Botanical details",
+      "title": "French Alps",
       "slug": "botanical-details",
       "note": "",
       "photos": [
