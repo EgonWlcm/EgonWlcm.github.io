@@ -33,13 +33,13 @@ const GALLERY = {
           "width": 1536,
           "height": 2048,
           "shape": "wide"
-        }
+        },
         {
           "src": "img/gallery/nature/dolomites/p1-41.jpg",
           "width": 1536,
           "height": 2048,
           "shape": "wide"
-        }
+        },
         {
           "src": "img/gallery/nature/dolomites/p1-12.jpg",
           "width": 1536,
