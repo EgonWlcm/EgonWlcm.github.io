@@ -364,7 +364,7 @@ const GALLERY = {
           "shape": "wide"
         },
                 {
-          "src": "img/gallery/architecture/landscape/a-19.jpg",
+          "src": "img/gallery/architecture/landscape/a-24.jpg",
           "width": 1536,
           "height": 2048,
           "shape": "wide"
@@ -394,25 +394,7 @@ const GALLERY = {
           "shape": "wide"
         },
                 {
-          "src": "img/gallery/architecture/landscape/a-24.jpg",
-          "width": 1536,
-          "height": 2048,
-          "shape": "wide"
-        },
-                {
-          "src": "img/gallery/architecture/landscape/a-25.jpg",
-          "width": 1536,
-          "height": 2048,
-          "shape": "wide"
-        },
-                {
-          "src": "img/gallery/architecture/landscape/a-26.jpg",
-          "width": 1536,
-          "height": 2048,
-          "shape": "wide"
-        },
-                {
-          "src": "img/gallery/architecture/landscape/a-27.jpg",
+          "src": "img/gallery/architecture/landscape/a-19.jpg",
           "width": 1536,
           "height": 2048,
           "shape": "wide"
@@ -424,34 +406,95 @@ const GALLERY = {
           "shape": "wide"
         },
                 {
+          "src": "img/gallery/architecture/landscape/a-30.jpg",
+          "width": 1536,
+          "height": 2048,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/landscape/a-27.jpg",
+          "width": 1536,
+          "height": 2048,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/landscape/a-25.jpg",
+          "width": 1536,
+          "height": 2048,
+          "shape": "wide"
+        },
+                {
           "src": "img/gallery/architecture/landscape/a-29.jpg",
           "width": 1536,
           "height": 2048,
           "shape": "wide"
         },
                 {
-          "src": "img/gallery/architecture/landscape/a-30.jpg",
+          "src": "img/gallery/architecture/landscape/a-26.jpg",
           "width": 1536,
           "height": 2048,
           "shape": "wide"
-        },
+        }
       ]
     },
     {
-      "title": "Architectural details",
+      "title": "Iceland",
       "slug": "details",
       "note": "",
       "photos": [
         {
-          "src": "img/gallery/architecture/details/p2_10.jpg",
+          "src": "img/gallery/architecture/details/a.jpg",
           "width": 1229,
           "height": 1536,
           "shape": "wide"
         },
         {
-          "src": "img/gallery/architecture/details/p2_43.jpg",
+          "src": "img/gallery/architecture/details/b.jpg",
           "width": 1229,
-          "height": 1536
+          "height": 1536,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/details/c.jpg",
+          "width": 1229,
+          "height": 1536,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/details/d.jpg",
+          "width": 1229,
+          "height": 1536,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/details/e.jpg",
+          "width": 1229,
+          "height": 1536,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/details/f.jpg",
+          "width": 1229,
+          "height": 1536,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/details/g.jpg",
+          "width": 1229,
+          "height": 1536,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/details/h.jpg",
+          "width": 1229,
+          "height": 1536,
+          "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/details/i.jpg",
+          "width": 1229,
+          "height": 1536,
+          "shape": "wide"
         }
       ]
     }
