@@ -117,24 +117,84 @@ const GALLERY = {
       "note": "",
       "photos": [
         {
-          "src": "img/gallery/nature/botanical-details/hero.jpg",
+          "src": "img/gallery/nature/botanical-details/a-01.jpg",
           "width": 3381,
           "height": 1420
         },
         {
-          "src": "img/gallery/nature/botanical-details/p2_16.jpg",
-          "width": 1229,
-          "height": 1536
+          "src": "img/gallery/nature/botanical-details/a-02.jpg",
+          "width": 3381,
+          "height": 1420
         },
-        {
-          "src": "img/gallery/nature/botanical-details/p2_35.jpg",
-          "width": 1229,
-          "height": 1536
+                {
+          "src": "img/gallery/nature/botanical-details/a-03.jpg",
+          "width": 3381,
+          "height": 1420
         },
-        {
-          "src": "img/gallery/nature/botanical-details/p2_51.jpg",
-          "width": 1229,
-          "height": 1536
+                {
+          "src": "img/gallery/nature/botanical-details/a-04.jpg",
+          "width": 3381,
+          "height": 1420
+        },
+                {
+          "src": "img/gallery/nature/botanical-details/a-05.jpg",
+          "width": 3381,
+          "height": 1420
+        },
+                {
+          "src": "img/gallery/nature/botanical-details/a-06.jpg",
+          "width": 3381,
+          "height": 1420
+        },
+                {
+          "src": "img/gallery/nature/botanical-details/a-07.jpg",
+          "width": 3381,
+          "height": 1420
+        },
+                {
+          "src": "img/gallery/nature/botanical-details/a-08.jpg",
+          "width": 3381,
+          "height": 1420
+        },
+                {
+          "src": "img/gallery/nature/botanical-details/a-09.jpg",
+          "width": 3381,
+          "height": 1420
+        },
+                {
+          "src": "img/gallery/nature/botanical-details/a-10.jpg",
+          "width": 3381,
+          "height": 1420
+        },
+                {
+          "src": "img/gallery/nature/botanical-details/a-11.jpg",
+          "width": 3381,
+          "height": 1420
+        },
+                {
+          "src": "img/gallery/nature/botanical-details/a-12.jpg",
+          "width": 3381,
+          "height": 1420
+        },
+                {
+          "src": "img/gallery/nature/botanical-details/a-13.jpg",
+          "width": 3381,
+          "height": 1420
+        },
+                {
+          "src": "img/gallery/nature/botanical-details/a-14.jpg",
+          "width": 3381,
+          "height": 1420
+        },
+                {
+          "src": "img/gallery/nature/botanical-details/a-15.jpg",
+          "width": 3381,
+          "height": 1420
+        },
+                {
+          "src": "img/gallery/nature/botanical-details/a-16.jpg",
+          "width": 3381,
+          "height": 1420
         }
       ]
     }
