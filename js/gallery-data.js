@@ -486,7 +486,7 @@ const GALLERY = {
       "note": "",
       "photos": [
         {
-          "src": "img/gallery/architecture/norway/a.jpg",
+          "src": "img/gallery/architecture/norway/a.jpeg",
           "width": 1229,
           "height": 1536,
           "shape": "wide"
@@ -498,13 +498,13 @@ const GALLERY = {
           "shape": "wide"
         },
                 {
-          "src": "img/gallery/architecture/norway/c.jpg",
+          "src": "img/gallery/architecture/norway/c.jpeg",
           "width": 1229,
           "height": 1536,
           "shape": "wide"
         },
                 {
-          "src": "img/gallery/architecture/norway/d.jpg",
+          "src": "img/gallery/architecture/norway/d.jpeg",
           "width": 1229,
           "height": 1536,
           "shape": "wide"
@@ -516,7 +516,7 @@ const GALLERY = {
           "shape": "wide"
         },
                 {
-          "src": "img/gallery/architecture/norway/f.jpg",
+          "src": "img/gallery/architecture/norway/f.jpeg",
           "width": 1229,
           "height": 1536,
           "shape": "wide"
