@@ -514,6 +514,12 @@ const GALLERY = {
           "width": 1229,
           "height": 1536,
           "shape": "wide"
+        },
+                {
+          "src": "img/gallery/architecture/norway/f.jpg",
+          "width": 1229,
+          "height": 1536,
+          "shape": "wide"
         }
       ]
     }
