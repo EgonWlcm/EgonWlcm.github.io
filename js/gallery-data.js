@@ -211,22 +211,37 @@ const GALLERY = {
           "height": 1536
         },
         {
-          "src": "img/gallery/animals/primates/p2_7.jpg",
+          "src": "img/gallery/animals/primates/p2_24.jpg",
           "width": 1229,
           "height": 1536
         },
         {
-          "src": "img/gallery/animals/primates/p2_87.jpg",
+          "src": "img/gallery/animals/primates/p2_40.jpg",
           "width": 2592,
           "height": 2592
         },
         {
-          "src": "img/gallery/animals/primates/p2_42.jpg",
+          "src": "img/gallery/animals/primates/p2_54.jpg",
           "width": 1229,
           "height": 1536
         },
         {
+          "src": "img/gallery/animals/primates/p2_7.jpg",
+          "width": 1694,
+          "height": 2259
+        },
+                {
+          "src": "img/gallery/animals/primates/p2_87.jpg",
+          "width": 1694,
+          "height": 2259
+        },
+                        {
           "src": "img/gallery/animals/primates/p2_93.jpg",
+          "width": 1694,
+          "height": 2259
+        },
+                {
+          "src": "img/gallery/animals/primates/p2_78.jpg",
           "width": 1694,
           "height": 2259
         }
